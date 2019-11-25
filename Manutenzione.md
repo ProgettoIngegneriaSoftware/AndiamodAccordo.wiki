@@ -1,0 +1,1 @@
+I vostri strumenti e accessori(comprati da noi o meno) possono essere aggiustati da noi. Nella sezione manutenzione potete compilare un form con i vostri dati e il vostro prodotto. Potrete infine inviarci il prodotto per riparazioni varie e potrà essere rispedito a casa vostra.
