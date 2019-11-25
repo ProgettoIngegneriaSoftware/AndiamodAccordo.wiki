@@ -1,0 +1,2 @@
+Il sito permette di prenotare prodotti che al momento non sono disponibili nel negozio.
+Inserito il form, si può inviare richiesta e se verrà effettuato l'ordine, il prodotto può essere spedito a casa o perfino ritirato nel negozio fisico.
